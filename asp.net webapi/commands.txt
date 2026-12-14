@@ -1,0 +1,32 @@
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer --version 10.0.13
+dotnet add package Microsoft.EntityFrameworkCore.Design --version 10.0.13
+dotnet clean
+dotnet restore
+dotnet build
+
+dotnet build --no-restore
+dotnet run --no-build --launch-profile http
+
+Next learning step
+I recommend learning these topics in order:
+1. DTO (Data Transfer Object) – separate API input/output from database models.
+2. Data Annotations – validate student details.
+3. Dependency Injection – understand how services are injected.
+4. Repository Pattern – organize database operations.
+5. JWT Authentication – secure your API.
+6. React integration – connect a frontend to your Web API.
+
+How to implement DTO using ASP.NET Core WebAPI in 
+already my tested Studentscontroller
+
+How to implement Data Annotations using ASP.NET Core WebAPI in 
+already my tested Studentscontroller
+
+How to implement Dependency Injection using ASP.NET Core WebAPI in 
+already my tested Studentscontroller
+
+How to implement Repository Pattern using ASP.NET Core WebAPI in 
+already my tested Studentscontroller
+
+How to implement JWT Authentication using ASP.NET Core WebAPI in 
+already my tested Studentscontroller
