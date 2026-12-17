@@ -22,10 +22,13 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
+//HTTPS Redirection
 app.UseHttpsRedirection();
 
+//Authorization
 app.UseAuthorization();
 
+//MapControllers
 app.MapControllers();
 
 app.Run();
